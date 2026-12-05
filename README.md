@@ -1,18 +1,14 @@
-
-
-
 # livliv-nsh
 
 [English](README.en.md) | [日本語](README.ja.md) | 简体中文
 
 ![livliv-nsh — 原生 2.5D & 3D 虚拟形象引擎、舞台编排与悬浮桌宠](assets/card_intro.png)
 
-
 [LivLiv](https://github.com/livliv-dev/player) 2.5D 角色与 VRM 3D 虚拟形象播放器的 **[Native Shell (NSH)](https://github.com/longbridge/nsh)** 实现与可复用 `nshm` 扩展模块（还有一个演示应用）。模型解析、物理模拟与 wgpu 渲染全部运行在 Rust 侧独立渲染线程中，每帧零数据经过 QuickJS。
 
 仓库内置完整的 **LivLiv Studio** 演示应用与开箱即用的演示素材（2.5D 角色 `Kujira`、3D VRM 1.0 角色 `Sendagaya Shino`、2 段 `.vrma` 全身动作与 6 段中文表现力语音；各素材的元数据与单独许可条款详见 [assets/CREDITS.md](assets/CREDITS.md)）。
 
-https://github.com/user-attachments/assets/707ab437-ca50-4843-9334-ef9fe17f3593
+<https://github.com/user-attachments/assets/707ab437-ca50-4843-9334-ef9fe17f3593>
 
 ## 关键能力概览
 
@@ -62,6 +58,7 @@ cargo test --manifest-path ext/livliv-nsh-native/Cargo.toml --features camera --
 ```
 
 可用 Cargo features（定义见 [ext/livliv-nsh-native/Cargo.toml](ext/livliv-nsh-native/Cargo.toml)）：
+
 - **`audio`（默认开启）**：启用 `cpal` 本地音频输出以支持 `speak(wavBytes)`。
 - **`camera`（可选）**：启用 macOS `AVFoundation` + Apple `Vision` 本地摄像头面部追踪，并自动向打包元数据添加 `NSCameraUsageDescription`：
 

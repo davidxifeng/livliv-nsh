@@ -8,6 +8,8 @@
 
 リポジトリには完全な **LivLiv Studio** デモアプリと、すぐに動かせる同梱デモアセット（2.5D キャラクター `Kujira`、3D VRM 1.0 キャラクター `Sendagaya Shino`、`.vrma` 全身モーション 2 本、感情表現豊かな中国語ボイス 6 本）が含まれています。各アセットのメタデータと個別のライセンス条件は [assets/CREDITS.md](assets/CREDITS.md) を参照してください。
 
+<https://github.com/user-attachments/assets/707ab437-ca50-4843-9334-ef9fe17f3593>
+
 ## 主な機能
 
 - **2.5D LivLiv モデル**：`livliv-model` v4（v3 `livemaker-puppet` へ自動フォールバック）、`.livliv` ZIP（トップレベルの単一ディレクトリを自動除去）、展開済みディレクトリに対応しています。メッシュ変形、髪とソフトパーツ（`cheek` / `ear` / `mass`）のスプリング、全身フレーミング（`frame` / `whole` / `knee`）と `setView`、オフスクリーン白目マスキング、口パクフレーム、多言語ラベル対応の表情、タッチ反応を備えています。
@@ -56,6 +58,7 @@ cargo test --manifest-path ext/livliv-nsh-native/Cargo.toml --features camera --
 ```
 
 利用可能な Cargo features（定義は [ext/livliv-nsh-native/Cargo.toml](ext/livliv-nsh-native/Cargo.toml)）：
+
 - **`audio`（デフォルト有効）**：`speak(wavBytes)` 向けのローカル `cpal` オーディオ出力を有効化します。
 - **`camera`（オプション）**：macOS `AVFoundation` + Apple `Vision` によるオンデバイス顔トラッキングを有効化し、パッケージのメタデータに `NSCameraUsageDescription` を自動追加します。
 

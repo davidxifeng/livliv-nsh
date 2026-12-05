@@ -8,6 +8,8 @@ A **[Native Shell (NSH)](https://github.com/longbridge/nsh)** implementation and
 
 The repository ships the complete **LivLiv Studio** showcase app alongside ready-to-use bundled demo assets (2.5D character `Kujira`, 3D VRM 1.0 character `Sendagaya Shino`, 2 `.vrma` full-body motions, and 6 expressive Chinese voice clips; see [assets/CREDITS.md](assets/CREDITS.md) for metadata and per-asset license terms).
 
+<https://github.com/user-attachments/assets/707ab437-ca50-4843-9334-ef9fe17f3593>
+
 ## Key Capabilities
 
 - **2.5D LivLiv puppets**: Supports `livliv-model` v4 (auto-falling back to v3 `livemaker-puppet`), `.livliv` ZIP archives (auto-stripping a single top-level directory), and unpacked directories; mesh deformation, hair & soft-part (`cheek` / `ear` / `mass`) springs, full-body framing (`frame` / `whole` / `knee`) with `setView`, offscreen eye-white masking, mouth frames, localized expression labels, and touch reactions.
@@ -56,6 +58,7 @@ Add `ext/livliv-nsh-native` to your host app's `nsh.json`:
 ```
 
 Available Cargo features (defined in [ext/livliv-nsh-native/Cargo.toml](ext/livliv-nsh-native/Cargo.toml)):
+
 - **`audio` (enabled by default)**: Enables local `cpal` audio output for `speak(wavBytes)`.
 - **`camera` (optional)**: Enables macOS `AVFoundation` + Apple `Vision` on-device camera face tracking and automatically injects `NSCameraUsageDescription` into packaged metadata:
 
