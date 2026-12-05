@@ -1,0 +1,22 @@
+{
+  "name": "LivLiv Studio",
+  "id": "com.example.livlivnsh",
+  "version": "1.0.0",
+  "build": 1,
+  "theme": "theme.json",
+  "capabilities": {
+    "application": true,
+    "windows": {
+      "overlay": true
+    },
+    "picker": true
+  },
+  "dependencies": {
+    "livliv-nsh-native": {
+      "path": "ext/livliv-nsh-native",
+      "features": [
+        "camera"
+      ]
+    }
+  }
+}

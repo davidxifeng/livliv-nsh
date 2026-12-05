@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "packages": [
+    {
+      "name": "livliv-nsh-native",
+      "version": "0.2.0",
+      "path": "ext/livliv-nsh-native",
+      "module": "livliv-nsh-native",
+      "exports": {
+        "livliv-nsh-native/stage": "tsx/stage.tsx",
+        "livliv-nsh-native/views": "tsx/views.tsx"
+      }
+    }
+  ]
+}

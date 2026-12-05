@@ -1,0 +1,19 @@
+.nsh/
+target/
+.DS_Store
+**/.DS_Store
+main.png
+pet.png
+vrm.png
+vrm0.png
+demo-light.png
+demo-dark.png
+
+# Local extra test assets (only curated copyright-free showcase samples are tracked)
+assets/*.livliv
+!assets/p01.livliv
+assets/vrm/*.vrm
+!assets/vrm/sendagaya_shino.vrm
+assets/vrma/*
+!assets/vrma/demo_greeting.vrma
+!assets/vrma/demo_groove.vrma

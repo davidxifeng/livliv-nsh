@@ -1,0 +1,1 @@
+{"error":{"code":"missing-feature","message":"LivLiv: tiny-basisu.vrm is compressed with KTX2, and this page has no decoder for that. Export it uncompressed, or pass VrmBody a configureLoader"}}

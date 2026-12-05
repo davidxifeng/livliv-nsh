@@ -1,0 +1,52 @@
+[package]
+name = "livliv-nsh-native"
+version = "0.2.0"
+edition = "2024"
+license = "MIT"
+publish = false
+description = "LivLiv 2.5D puppet and VRM 3D avatar renderer for Native Shell (NSH)."
+keywords = ["nshm", "livliv", "vrm", "avatar", "wgpu"]
+
+[workspace]
+
+[features]
+default = ["audio"]
+# Local WAV playback via cpal for `speak()`. Disable if the host app owns audio output.
+audio = ["dep:cpal"]
+# macOS front-camera face tracking via AVFoundation + Vision.
+camera = [
+    "dep:objc2",
+    "dep:objc2-foundation",
+    "dep:objc2-av-foundation",
+    "dep:objc2-core-media",
+    "dep:objc2-core-video",
+    "dep:objc2-core-graphics",
+    "dep:dispatch2",
+    "dep:block2",
+]
+
+[dependencies]
+nsh-core = "0.8.0"
+nsh-gpu = "0.8.0"
+bytemuck = "1"
+image = { version = "0.25", default-features = false, features = ["webp", "png", "jpeg"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+flate2 = { version = "1", default-features = false, features = ["rust_backend"] }
+cpal = { version = "0.18", optional = true }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+objc2 = { version = "0.6", optional = true }
+objc2-foundation = { version = "0.3", optional = true }
+objc2-av-foundation = { version = "0.3", optional = true }
+objc2-core-media = { version = "0.3", optional = true }
+objc2-core-video = { version = "0.3", optional = true }
+objc2-core-graphics = { version = "0.3", optional = true }
+dispatch2 = { version = "0.3", optional = true }
+block2 = { version = "0.6", optional = true }
+
+[package.metadata.nsh.features.camera.macos.infoPlist]
+NSCameraUsageDescription = "Tracks your facial expressions locally on-device to animate the avatar."
+
+[dev-dependencies]
+futures = { version = "0.3", default-features = false, features = ["executor"] }

@@ -1,0 +1,6 @@
+{
+  "exports": {
+    "livliv-nsh-native/views": "tsx/views.tsx",
+    "livliv-nsh-native/stage": "tsx/stage.tsx"
+  }
+}
